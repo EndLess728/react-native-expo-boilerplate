@@ -191,6 +191,13 @@ Pushes with only `chore` / `docs` / `ci` commits release nothing. Store releases
 4. Put your API URLs in `.env.*` and your variables in the `env.ts` schema.
 5. Replace the `posts` example with your own features.
 
+## Support the Project
+
+If this boilerplate has saved you time, consider supporting its development:
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20the%20author-f97316?style=for-the-badge&logo=buy-me-a-coffee&logoColor=white)](https://www.buymeacoffee.com/mantu.728)
+[![Donate via PayPal](https://img.shields.io/badge/Donate-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/Monty728)
+
 ## License
 
 [MIT](LICENSE) © [EndLess728](https://github.com/EndLess728). Use it in personal and commercial projects. Apps generated with the CLI don't include this license: they're yours to license however you like.

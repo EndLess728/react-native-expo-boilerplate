@@ -23,6 +23,7 @@ export default defineConfig({
       social: [
         { icon: 'github', label: 'GitHub', href: REPO },
         { icon: 'npm', label: 'npm', href: NPM },
+        { icon: 'heart', label: 'Buy me a coffee', href: 'https://www.buymeacoffee.com/mantu.728' },
       ],
       editLink: { baseUrl: `${REPO}/edit/main/website/` },
       lastUpdated: true,
@@ -118,6 +119,7 @@ export default defineConfig({
             { label: 'FAQ', slug: 'reference/faq' },
           ],
         },
+        { label: 'Support the project ☕', slug: 'support' },
       ],
     }),
   ],

@@ -51,3 +51,7 @@ The app uses native modules (MMKV, Unistyles, Reanimated…), so it runs in a **
 :::
 
 Next: [create your first app](../quick-start/).
+
+## Support
+
+`react-native-expo-boilerplate` is free and open source. If it saves you time, you can [buy me a coffee](https://www.buymeacoffee.com/mantu.728) or [donate via PayPal](https://paypal.me/Monty728). See [Support the project](../../support/) for other ways to help.
